@@ -21,11 +21,11 @@ Hourly observations are converted into daily averages when at least 18 valid hou
 
 ## Main finding
 
-The adjusted roadside-to-background NO₂ ratio was estimated to be **9.8% lower** after 1 January 2025 (95% CI: **−12.1% to −7.4%**, p < 0.001; 703 daily observations).
+The adjusted roadside-to-background NO₂ ratio was estimated to be **9.8% lower** after 1 January 2025 (95% CI: **−12.2% to −7.4%**, p < 0.001; 703 daily observations).
 
 This is a statistically significant relative change, but it is **not proof that the zero-emission zone caused the reduction**. The roadside monitoring stations are outside the regulated zone, and the pre-policy fake-date test is significant for the pooled roadside series (p = 0.029), raising concerns about whether the relative trend was already changing before implementation.
 
-The additional change after fines began in July was not statistically significant (p = 0.143).
+The additional change after fines began in July was not statistically significant (p = 0.148).
 
 ## Data sources
 
