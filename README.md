@@ -30,9 +30,10 @@ The additional change after fines began in July was not statistically significan
 ## Run in Google Colab
 
 1. Open `policy_evaluation.ipynb` in Google Colab.
-2. Select **Runtime → Run all**.
-3. The notebook downloads the required RIVM yearly files and KNMI daily weather data if they are not already available in `data/raw/`.
-4. Filtered source data are cached in `data/processed/`; figures are saved in `figures/`.
+2. Add the files from the data zip into data/raw (4 csv files and 1 txt file)
+3. Select **Runtime → Run all**.
+4. The notebook downloads the required RIVM yearly files and KNMI daily weather data if they are not already available in `data/raw/`.
+5. Figures are saved in `figures/`.
 
 To install the required packages locally:
 
