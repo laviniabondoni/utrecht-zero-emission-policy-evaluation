@@ -25,26 +25,6 @@ The additional change after fines began in July is not statistically significant
 
 These are suggestive associations, not definitive causal evidence that the policy caused the reduction.
 
-## Repository structure
-
-```text
-.
-├── policy_evaluation.ipynb
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── data/
-│   ├── raw/          # Downloaded source files; excluded from Git
-│   └── processed/    # Filtered station-level caches; excluded from Git
-├── docs/
-│   ├── audit_notes.md
-│   └── conceptual_model.mmd
-└── figures/
-    ├── fig1_monthly_no2.png
-    ├── fig2_daily_ratio.png
-    └── fig3_effects.png
-```
-
 ## Run in Google Colab
 
 1. Open `policy_evaluation.ipynb` from this GitHub repository in Google Colab.
