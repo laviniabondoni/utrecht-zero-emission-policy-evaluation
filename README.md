@@ -27,20 +27,6 @@ This is a statistically significant relative change, but it is **not proof that 
 
 The additional change after fines began in July was not statistically significant (p = 0.143).
 
-## Run in Google Colab
-
-1. Open `policy_evaluation.ipynb` in Google Colab.
-2. Add the files from the data zip into data/raw (4 csv files and 1 txt file)
-3. Select **Runtime → Run all**.
-4. The notebook downloads the required RIVM yearly files and KNMI daily weather data if they are not already available in `data/raw/`.
-5. Figures are saved in `figures/`.
-
-To install the required packages locally:
-
-```bash
-pip install -r requirements.txt
-```
-
 ## Data sources
 
 - [RIVM Luchtmeetnet open data](https://data.rivm.nl/data/luchtmeetnet/)
@@ -57,3 +43,17 @@ pip install -r requirements.txt
 - PM2.5 is included only as a supplementary outcome and is not a clean placebo.
 
 The findings should therefore be interpreted as suggestive evidence of a relative change in monitored roadside NO₂, not as a definitive causal estimate of the policy's impact.
+
+## Run in Google Colab
+
+1. Open `policy_evaluation.ipynb` in Google Colab.
+2. Add the files from the data zip into data/raw (4 csv files and 1 txt file)
+3. Select **Runtime → Run all**.
+4. The notebook downloads the required RIVM yearly files and KNMI daily weather data if they are not already available in `data/raw/`.
+5. Figures are saved in `figures/`.
+
+To install the required packages locally:
+
+```bash
+pip install -r requirements.txt
+```
